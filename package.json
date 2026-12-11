@@ -1,0 +1,19 @@
+{
+  "name": "copilotbridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-account API gateway for GitHub Copilot CLI, with browser login and per-account API keys.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/bridge.test.mjs"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cross-spawn": "^7.0.3",
+    "@github/copilot": "^1.0.123",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "mysql2": "^3.24.2"
+  }
+}
